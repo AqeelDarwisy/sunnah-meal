@@ -1,0 +1,12 @@
+{
+  "name": "sunnah-meal-app",
+  "version": "1.0.0",
+  "main": "main.js",
+  "description": "Electron app that suggests Sunnah-based meals and allows CRUD meal planning",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^33.0.0"
+  }
+}

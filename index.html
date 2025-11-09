@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Sunnah Meal Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <h1>Sunnah Meal Finder</h1>
+    <div class="subtitle">Search recipes by ingredient (Spoonacular API). Add to weekly plan and review.</div>
+  </div>
+
+  <div class="search-section">
+    <input id="ingredientInput" placeholder="Enter Sunnah ingredient (e.g. dates, honey)">
+    <button id="searchBtn" class="btn">Search</button>
+    <button id="openWeekly" class="btn">Open Weekly Plan</button>
+    <button id="openFav" class="btn">Favorites</button>
+  </div>
+
+  <div id="results" class="grid"></div>
+
+  <div class="footer">Built with Spoonacular API • Local CRUD via LocalStorage</div>
+
+  <script src="crud.js"></script>
+  <script src="search.js"></script>
+</body>
+</html>
