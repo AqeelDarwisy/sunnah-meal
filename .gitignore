@@ -1,6 +1,5 @@
-node_modules/
-*.log
-*.env
-*.DS_Store
-/dist/
-.vscode/
+echo "node_modules/
+dist/
+build/
+.env
+*.log" > .gitignore
